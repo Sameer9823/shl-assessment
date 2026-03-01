@@ -1,0 +1,30 @@
+scraper:
+  base_url: "https://www.shl.com/solutions/products/product-catalog/"
+  delay_between_requests: 1.5
+  max_retries: 3
+  timeout: 30
+
+embedding:
+  model_name: "BAAI/bge-large-en-v1.5"
+  batch_size: 32
+  device: "cpu"
+
+retrieval:
+  top_k_candidates: 30
+  collection_name: "shl_assessments"
+  chroma_persist_path: "./chroma_db"
+
+reranking:
+  mmr_lambda: 0.7
+  final_n: 10
+  min_n: 5
+
+llm:
+  provider: "gemini"
+  model: "gemini-1.5-flash"
+  temperature: 0.0
+  max_tokens: 512
+
+api:
+  host: "0.0.0.0"
+  port: 8000

@@ -1,0 +1,148 @@
+{
+  "mean_recall_at_k": 0.0,
+  "mean_precision_at_k": 0.0,
+  "num_queries": 10,
+  "k": 10,
+  "per_query": {
+    "Hiring a finance analyst who can work with Excel and SQL and has strong numerical reasoning.": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "predicted_count": 10,
+      "relevant_count": 5,
+      "hits": 0,
+      "missed": [
+        "https://www.shl.com/solutions/products/product-catalog/view/verify-numerical-ability/",
+        "https://www.shl.com/solutions/products/product-catalog/view/sql-new/",
+        "https://www.shl.com/solutions/products/product-catalog/view/verify-interactive-g-plus/",
+        "https://www.shl.com/solutions/products/product-catalog/view/accounts-payable-new/",
+        "https://www.shl.com/solutions/products/product-catalog/view/occupational-personality-questionnaire-opq32r/"
+      ]
+    },
+    "Hiring a senior sales manager who can lead a team and build client relationships.": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "predicted_count": 10,
+      "relevant_count": 5,
+      "hits": 0,
+      "missed": [
+        "https://www.shl.com/solutions/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+        "https://www.shl.com/solutions/products/product-catalog/view/universal-competency-framework/",
+        "https://www.shl.com/solutions/products/product-catalog/view/workplace-personality-inventory-ii/",
+        "https://www.shl.com/solutions/products/product-catalog/view/sales-representative-solution/",
+        "https://www.shl.com/solutions/products/product-catalog/view/motivational-questionnaire-mqm5/"
+      ]
+    },
+    "I am hiring for Java developers who can also collaborate effectively with my business teams.": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "predicted_count": 10,
+      "relevant_count": 5,
+      "hits": 0,
+      "missed": [
+        "https://www.shl.com/solutions/products/product-catalog/view/automata-fix-new/",
+        "https://www.shl.com/solutions/products/product-catalog/view/java-new/",
+        "https://www.shl.com/solutions/products/product-catalog/view/technology-professional-8-0-job-focused-assessment/",
+        "https://www.shl.com/solutions/products/product-catalog/view/workplace-personality-inventory-ii/",
+        "https://www.shl.com/solutions/products/product-catalog/view/verify-interactive-g-plus/"
+      ]
+    },
+    "I am hiring for an analyst and want applications screened using cognitive and personality tests.": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "predicted_count": 10,
+      "relevant_count": 5,
+      "hits": 0,
+      "missed": [
+        "https://www.shl.com/solutions/products/product-catalog/view/verify-interactive-g-plus/",
+        "https://www.shl.com/solutions/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+        "https://www.shl.com/solutions/products/product-catalog/view/verify-numerical-ability/",
+        "https://www.shl.com/solutions/products/product-catalog/view/verify-verbal-ability-next-generation/",
+        "https://www.shl.com/solutions/products/product-catalog/view/universal-competency-framework/"
+      ]
+    },
+    "Looking for a customer service representative with empathy and problem-solving skills.": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "predicted_count": 10,
+      "relevant_count": 5,
+      "hits": 0,
+      "missed": [
+        "https://www.shl.com/solutions/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+        "https://www.shl.com/solutions/products/product-catalog/view/workplace-personality-inventory-ii/",
+        "https://www.shl.com/solutions/products/product-catalog/view/verify-verbal-ability-next-generation/",
+        "https://www.shl.com/solutions/products/product-catalog/view/customer-service-solution/",
+        "https://www.shl.com/solutions/products/product-catalog/view/motivational-questionnaire-mqm5/"
+      ]
+    },
+    "Looking for graduate entry-level candidates for a management trainee program.": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "predicted_count": 10,
+      "relevant_count": 5,
+      "hits": 0,
+      "missed": [
+        "https://www.shl.com/solutions/products/product-catalog/view/verify-interactive-g-plus/",
+        "https://www.shl.com/solutions/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+        "https://www.shl.com/solutions/products/product-catalog/view/graduate-8-0-job-focused-assessment/",
+        "https://www.shl.com/solutions/products/product-catalog/view/verify-verbal-ability-next-generation/",
+        "https://www.shl.com/solutions/products/product-catalog/view/motivational-questionnaire-mqm5/"
+      ]
+    },
+    "Looking to hire mid-level professionals who are proficient in Python SQL and JavaScript.": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "predicted_count": 10,
+      "relevant_count": 5,
+      "hits": 0,
+      "missed": [
+        "https://www.shl.com/solutions/products/product-catalog/view/python-new/",
+        "https://www.shl.com/solutions/products/product-catalog/view/sql-new/",
+        "https://www.shl.com/solutions/products/product-catalog/view/javascript-new/",
+        "https://www.shl.com/solutions/products/product-catalog/view/verify-interactive-g-plus/",
+        "https://www.shl.com/solutions/products/product-catalog/view/technology-professional-8-0-job-focused-assessment/"
+      ]
+    },
+    "Need a DevOps engineer with AWS and Docker experience who works well in agile teams.": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "predicted_count": 10,
+      "relevant_count": 5,
+      "hits": 0,
+      "missed": [
+        "https://www.shl.com/solutions/products/product-catalog/view/technology-professional-8-0-job-focused-assessment/",
+        "https://www.shl.com/solutions/products/product-catalog/view/verify-interactive-g-plus/",
+        "https://www.shl.com/solutions/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+        "https://www.shl.com/solutions/products/product-catalog/view/linux-new/",
+        "https://www.shl.com/solutions/products/product-catalog/view/workplace-personality-inventory-ii/"
+      ]
+    },
+    "Need a project manager who can manage stakeholders communicate clearly and deliver on time.": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "predicted_count": 10,
+      "relevant_count": 5,
+      "hits": 0,
+      "missed": [
+        "https://www.shl.com/solutions/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+        "https://www.shl.com/solutions/products/product-catalog/view/universal-competency-framework/",
+        "https://www.shl.com/solutions/products/product-catalog/view/verify-interactive-g-plus/",
+        "https://www.shl.com/solutions/products/product-catalog/view/workplace-personality-inventory-ii/",
+        "https://www.shl.com/solutions/products/product-catalog/view/motivational-questionnaire-mqm5/"
+      ]
+    },
+    "Recruiting a data scientist who can build ML models and communicate insights to stakeholders.": {
+      "recall_at_k": 0.0,
+      "precision_at_k": 0.0,
+      "predicted_count": 10,
+      "relevant_count": 5,
+      "hits": 0,
+      "missed": [
+        "https://www.shl.com/solutions/products/product-catalog/view/python-new/",
+        "https://www.shl.com/solutions/products/product-catalog/view/verify-interactive-g-plus/",
+        "https://www.shl.com/solutions/products/product-catalog/view/occupational-personality-questionnaire-opq32r/",
+        "https://www.shl.com/solutions/products/product-catalog/view/r-new/",
+        "https://www.shl.com/solutions/products/product-catalog/view/verify-numerical-ability/"
+      ]
+    }
+  }
+}
