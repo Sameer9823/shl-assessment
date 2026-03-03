@@ -214,4 +214,4 @@ async def run_scraper() -> list[dict]:
 
 
 if __name__ == "__main__":
-    asyncio.run(run_scraper())
+    asyncio.run(run_scraper()) 
